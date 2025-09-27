@@ -1,0 +1,1 @@
+export type HelloCallable = (name: string) => string;
